@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Logs & reports
+auto_play_logs/
+*.log
+analysis_report.md
+player_agent_strings.txt
+
+# Runtime temp files
+debug.log
+exe_err.txt
+exe_out.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# PyInstaller
+*.exe
+*.pkg
+*.toc
+*.pyz
+base_library.zip
+warn-*.txt
+xref-*.html
